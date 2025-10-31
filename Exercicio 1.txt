@@ -1,0 +1,39 @@
+1. Pessoa
+Características: Nome, Idade, CPF, Email
+Ações: Andar, Comer, Dormir, Falar
+
+2. Carro
+Características: Marca, Modelo, Cor, Placa
+Ações: Ligar, Acelerar, Frear, Buzinar
+
+3. Cachorro
+Características: Raça, Idade, Cor, Peso
+Ações: Latir, Correr, Comer, Dormir
+
+4. Celular
+Características: Marca, Modelo, Cor, Capacidade
+Ações: Ligar, Tirar Foto, Tocar Música
+
+5. Livro
+Características: Título, Autor, Gênero, Número de Páginas
+Ações: Abrir, Fechar, Ser Lido
+
+6. Computador
+Características: Processador, Memória, Armazenamento, Tela
+Ações: Ligar, Processar Dados, Desligar
+
+7. Bicicleta
+Características: Cor, Tamanho, Tipo, Número de Marchas
+Ações: Pedalar, Frear, Virar
+
+8. Televisão
+Características: Tamanho, Marca, Resolução, Tipo de Tela
+Ações: Ligar, Trocar Canal, Aumentar Volume
+
+9. Geladeira
+Características: Capacidade, Cor, Marca, Consumo de Energia
+Ações: Resfriar, Congelar, Armazenar
+
+10. Relógio
+Características: Marca, Tipo, Cor, Material
+Ações: Marcar Hora, Despertar, Cronometrar
